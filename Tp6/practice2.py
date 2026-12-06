@@ -40,7 +40,7 @@ product3.Display_product()
 
 #operater
 print("Product after add stock and remove stock")
-product1.add_stock(100)
+product1.add_stock(500)
 
 product1.remove_stock(200)
 product1.remove_stock(1000)
